@@ -23,8 +23,8 @@ account-api:    account.biosimulations.dev
 
 platform-api:    api.biosimulations.dev 
 
-dispatch-api:    dispatch.biosimulations.dev 
+dispatch-api:    run.api.biosimulations.dev 
 
-ontology-api:    ontology.biosimulations.dev 
+ontology-api:    ontology.api.biosimulations.dev 
 
 simulator-api:    api.biosimulators.dev 
