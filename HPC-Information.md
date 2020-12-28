@@ -1,7 +1,7 @@
 # HPC Resource
 
 ## Public Resources (Available without VPN. Authorization still needed)
-Jobs are submitted by the crmbapi service account to xanadu-submit-ext.cam.uchc.edu
+Jobs are submitted by the crmbapi service account to biosim-submit-ext.cam.uchc.edu
 NFS is located at uchc-app.bioscience-ct.net/projects/CRBM/biosimulations
 
 ## Private Resources (Available only on internal network)
