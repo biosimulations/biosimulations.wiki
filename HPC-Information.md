@@ -9,3 +9,6 @@ Singularity images are built on singularity.cam.uchc.edu
 Singularity images are stored in the nfs in the singularity_images directory.
 The NFS is located at cfs09.cam.uchc.edu:/projects/CRBM/biosimulations
 
+### s3 buckets
+s3 buckets are at 
+
